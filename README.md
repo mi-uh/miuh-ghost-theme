@@ -16,7 +16,8 @@ make a site GDPR compliant; see the [privacy checklist](#privacy-checklist).
 
 - Warm editorial design, light and dark mode
 - Self-hosted Source Serif 4, local Portal, Search and Comments
-- **Blog** page template (`custom-blog.hbs`): posts grouped by primary tag
+- **Texte** page template (`custom-blog.hbs`): posts tagged `#texte`, newest first
+- **Fotografie** page template (`custom-fotografie.hbs`): posts tagged `#fotografie`, newest first
 - **Homepage subheadline** setting below the site description
 - **Consent banner** for self-hosted Matomo
 - Custom styles isolated in `assets/css/custom.css`
