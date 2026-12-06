@@ -1,0 +1,24 @@
+{{!--
+    Page with the title and the latest posts carrying the given tag, newest
+    first. Usage: {{> "tagged-posts" tag="hash-texte"}}
+--}}
+
+<main class="site-main outer">
+    <div class="inner posts">
+
+        {{#post}}
+            <header class="article-header">
+                <h1 class="article-title">{{title}}</h1>
+            </header>
+        {{/post}}
+
+        <div class="post-feed">
+            {{#get "posts" filter="tag:{{tag}}" include="authors,tags" order="published_at desc" limit="50"}}
+                {{#foreach posts}}
+                    {{> "post-card"}}
+                {{/foreach}}
+            {{/get}}
+        </div>
+
+    </div>
+</main>
