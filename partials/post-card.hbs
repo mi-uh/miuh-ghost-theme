@@ -58,8 +58,9 @@ which templates loop over to generate a list of posts. --}}
                     {{title}}
                 </h2>
             </header>
-            {{#if excerpt}}
-                <div class="post-card-excerpt">{{excerpt}}</div>
+            {{!-- Only the custom excerpt: Ghost empties excerpt on gated posts --}}
+            {{#if custom_excerpt}}
+                <div class="post-card-excerpt">{{custom_excerpt}}</div>
             {{/if}}
         </a>
 
