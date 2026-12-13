@@ -492,6 +492,28 @@ h1, h2, h3, h4, h5, h6 {
     }
 }
 
+/* Post byline: Share and Subscribe buttons side by side; on narrow screens
+   they move to their own line below the author */
+.article-byline {
+    flex-wrap: wrap;
+}
+
+.article-byline-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.gh-button-subscribe,
+.gh-button-subscribe:hover {
+    color: var(--ghost-accent-color);
+    border-color: var(--ghost-accent-color);
+}
+
+.gh-button-subscribe:hover {
+    color: #fff;
+    background: var(--ghost-accent-color);
+}
+
 
 /* 6. Footer
 /* ---------------------------------------------------------- */
@@ -569,6 +591,16 @@ html.dark-mode ::selection {
     background: rgba(209, 154, 106, 0.3);
 }
 
+html.dark-mode .gh-button-subscribe {
+    color: var(--dark-link);
+    border-color: var(--dark-link);
+}
+
+html.dark-mode .gh-button-subscribe:hover {
+    color: var(--color-darkmode);
+    background: var(--dark-link);
+}
+
 html.dark-mode .footer-cta-button {
     background: var(--dark-cta-bg);
     border-color: var(--dark-cta-border);
@@ -622,6 +654,16 @@ html.dark-mode .site-footer {
 
     html.auto-color ::selection {
         background: rgba(209, 154, 106, 0.3);
+    }
+
+    html.auto-color .gh-button-subscribe {
+        color: var(--dark-link);
+        border-color: var(--dark-link);
+    }
+
+    html.auto-color .gh-button-subscribe:hover {
+        color: var(--color-darkmode);
+        background: var(--dark-link);
     }
 
     html.auto-color .footer-cta-button {
