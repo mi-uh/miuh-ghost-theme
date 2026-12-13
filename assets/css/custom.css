@@ -502,16 +502,16 @@ h1, h2, h3, h4, h5, h6 {
     gap: 8px;
 }
 
+/* Subscribe: same look as the header button (2px accent border, only the
+   text gets stronger on hover); text colors come from .gh-button-share */
 .gh-button-subscribe,
 .gh-button-subscribe:hover {
     border-width: 2px;
-    color: var(--ghost-accent-color);
     border-color: var(--ghost-accent-color);
 }
 
 .gh-button-subscribe:hover {
-    color: #fff;
-    background: var(--ghost-accent-color);
+    color: #000;
 }
 
 
@@ -591,14 +591,13 @@ html.dark-mode ::selection {
     background: rgba(209, 154, 106, 0.3);
 }
 
-html.dark-mode .gh-button-subscribe {
-    color: var(--dark-link);
-    border-color: var(--dark-link);
+html.dark-mode .gh-button-subscribe,
+html.dark-mode .gh-button-subscribe:hover {
+    border-color: var(--ghost-accent-color);
 }
 
 html.dark-mode .gh-button-subscribe:hover {
-    color: var(--color-darkmode);
-    background: var(--dark-link);
+    color: #fff;
 }
 
 html.dark-mode .footer-cta-button {
@@ -656,14 +655,13 @@ html.dark-mode .site-footer {
         background: rgba(209, 154, 106, 0.3);
     }
 
-    html.auto-color .gh-button-subscribe {
-        color: var(--dark-link);
-        border-color: var(--dark-link);
+    html.auto-color .gh-button-subscribe,
+    html.auto-color .gh-button-subscribe:hover {
+        border-color: var(--ghost-accent-color);
     }
 
     html.auto-color .gh-button-subscribe:hover {
-        color: var(--color-darkmode);
-        background: var(--dark-link);
+        color: #fff;
     }
 
     html.auto-color .footer-cta-button {
