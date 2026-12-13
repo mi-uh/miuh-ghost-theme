@@ -65,7 +65,7 @@ container is recreated; the site is briefly offline.**
 | Where | Setting | Value |
 | --- | --- | --- |
 | General | Publication language | `de` |
-| Design & branding → Brand | Accent color | `#8a4f25` |
+| Design & branding → Brand | Accent color | `#99582a` |
 | Design & branding → Site wide | Navigation layout | Stacked |
 | | Title font / Body font | Elegant serif |
 | | Color scheme | Auto |
