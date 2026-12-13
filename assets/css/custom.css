@@ -293,7 +293,7 @@ h1, h2, h3, h4, h5, h6 {
 .gh-head-button,
 .has-cover .gh-head-button {
     background: transparent;
-    border: 1px solid rgba(153, 88, 42, 0.75);
+    border: 2px solid var(--ghost-accent-color);
     color: var(--hf-text-dim);
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -301,7 +301,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .gh-head-button:hover {
-    border-color: var(--hf-accent);
     color: var(--color-nav-link);
 }
 
@@ -505,6 +504,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .gh-button-subscribe,
 .gh-button-subscribe:hover {
+    border-width: 2px;
     color: var(--ghost-accent-color);
     border-color: var(--ghost-accent-color);
 }
